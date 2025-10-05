@@ -132,7 +132,7 @@ a {
   text-decoration: underline;
 }
 
-.container {
+._container {
   max-width: 1600px;
   margin-left: auto;
   margin-right: auto;
@@ -140,7 +140,7 @@ a {
   padding-right: 80px;
 }
 
-.container.cc-fullwidth {
+._container.cc-fullwidth {
   max-width: none;
   padding-left: 0;
   padding-right: 0;
@@ -5344,7 +5344,7 @@ a {
     font-size: 32px;
   }
 
-  .container {
+  ._container {
     padding-left: 20px;
     padding-right: 20px;
   }
